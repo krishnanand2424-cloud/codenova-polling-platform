@@ -1,0 +1,20 @@
+# Python & FastAPI Backend
+server/venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# React & Vite Frontend
+client/node_modules/
+node_modules/
+client/dist/
+dist/
+.vite/
+
+# Environment & System Files
+.env
+.env.local
+.DS_Store
+Thumbs.db
